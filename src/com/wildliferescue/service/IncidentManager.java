@@ -44,10 +44,10 @@ public class IncidentManager {
     }
 
     //reporting part
-    // Use case "Report Incident" (activity diagram, Figure 3.1):
-    // 1. generate a unique ID and record the incident as Pending Assignment
-    // 2. FORK: calculate the priority and search for teams at the same time
-    // 3. JOIN: wait for both to finish
+    // Use case "Report Incident"
+    //generate a unique ID and record the incident as Pending Assignment
+    //calculate the priority and search for teams at the same time
+    //wait for both to finish
     public RescueIncident reportIncident(Animal animal, String location, boolean highRiskLocation,
                                          int numberOfAnimals, boolean immediateDanger,
                                          Reporter reporter, List<Equipment> requiredEquipment)
